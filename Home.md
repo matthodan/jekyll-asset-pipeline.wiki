@@ -9,6 +9,7 @@
 
 ### Table of Contents
 
+- [How It Works](http://github.com/matthodan/jekyll-asset-pipeline/wiki/How-It-Works)
 - [Getting Started](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Getting-Started)
 - [Asset Preprocessing](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Preprocessing)
 - [Asset Compression](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Compression)
