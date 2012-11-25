@@ -9,7 +9,8 @@
 
 ### Table of Contents
 
-- [Getting Started](https://github.com/matthodan/jekyll-asset-pipeline/wiki/Getting-Started)
-- [Asset Preprocessing](https://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Preprocessing)
-- [Asset Compression](https://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Compression)
-- [Templates](https://github.com/matthodan/jekyll-asset-pipeline/wiki/Templates)
+- [Getting Started](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Getting-Started)
+- [Asset Preprocessing](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Preprocessing)
+- [Asset Compression](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Compression)
+- [Templates](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Templates)
+- [Configuration](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Configuration)
