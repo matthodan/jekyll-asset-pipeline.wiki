@@ -1,3 +1,5 @@
+### Introducing Jekyll Asset Pipeline
+
 [Jekyll Asset Pipeline](http://www.matthodan.com/2012/11/22/jekyll-asset-pipeline.html) is a powerful asset pipeline that automatically collects, converts and compresses your site's JavaScript and CSS assets when you compile your Jekyll site.  Here are some of its features:
 
 - Declarative dependency management via asset manifests
