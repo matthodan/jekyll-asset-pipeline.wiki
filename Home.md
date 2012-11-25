@@ -9,7 +9,7 @@
 - Automatic generation of HTML "link" and "script" tags that point to bundled assets
 - Integrates seamlessly into Jekyll's workflow, including auto site regeneration
 
-### Table of Contents
+### Documentation
 
 - [How It Works](http://github.com/matthodan/jekyll-asset-pipeline/wiki/How-It-Works)
 - [Getting Started](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Getting-Started)
