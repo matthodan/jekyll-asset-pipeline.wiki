@@ -1,4 +1,4 @@
-Jekyll Asset Pipeline provides the following two configuration options that can be controlled by adding the following to the end of your project's "\_config.yml" file.
+[Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline) provides the following two configuration options that can be controlled by adding the following to the end of your project's "\_config.yml" file.
 
 ``` yaml
 asset_pipeline:
