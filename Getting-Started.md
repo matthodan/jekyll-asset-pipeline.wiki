@@ -42,4 +42,4 @@
 
 That is it!  You should now have bundled assets.  Look in the "_site" folder of your project for an "assets" folder that contains the bundled assets.  HTML tags that point to these assets have been placed in the HTML output where you included the Liquid blocks.
 
-You may notice that your assets have not been converted or compressed.
+You may notice that your assets have not been converted or compressed.  Read more about adding [converters](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Preprocessing) and [compressors](http://github.com/matthodan/jekyll-asset-pipeline/wiki/Asset-Compression).
