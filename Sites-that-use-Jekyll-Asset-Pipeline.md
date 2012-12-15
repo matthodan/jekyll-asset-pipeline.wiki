@@ -1,6 +1,6 @@
 Does your site use [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-asset-pipeline)?  If so, you should add a link for others to see to the following list:
 
-- [Matt's Blog](http://www.mattodan.com) : Matt Hodan is an investor, entrepreneur and technologist.  This is his blog.
+- [Matt's Blog](http://www.matthodan.com) : Matt Hodan is an investor, entrepreneur and technologist.  This is his blog.
 - Go ahead and add your site!
 
 ### Wiki Update Policy
