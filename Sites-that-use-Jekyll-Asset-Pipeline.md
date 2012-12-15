@@ -2,6 +2,7 @@ Does your site use [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-as
 
 - [Matt's Blog](http://www.matthodan.com) : Matt Hodan is an investor, entrepreneur and technologist.  This is his blog.
 - [Ben Linton.com](http://benlinton.com/) : I'm a web developer and web designer. I strive to make the web a better place.
+- [Jay Hayes](http://iamvery.com/) : Personal website/blog for Jay Hayes.
 - Your site here... (keep this bullet)
 
 ### Wiki Update Policy
