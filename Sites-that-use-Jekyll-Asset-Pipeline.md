@@ -5,7 +5,7 @@ Does your site use [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-as
 
 ### Wiki Update Policy
 
-- Anybody can add their site to this list
+- Anybody can add their site to this list (click "Edit Page" to do so)
 - Broken links may be removed from the list
 - Links to sites that *do not* use Jekyll Asset Pipeline may be removed
 - Spam/promotions/etc. may be removed by anybody
