@@ -5,6 +5,7 @@ Does your site use [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-as
 - [Jay Hayes](http://iamvery.com/) : Personal website/blog for Jay Hayes.
 - [Vishal Telangre's Blog](http://blog.vishaltelangre.com/) : Personal website/blog for Vishal Telangre.
 - [Brewed In Palo Alto](http://www.brewedin.co/) : A publication about software, startups and other things thereabout.
+- [Larry Hynes](http://larryhynes.com) : A graphic designer in Galway, Ireland.
 - Your site here... (keep this bullet)
 
 ### Wiki Update Policy
