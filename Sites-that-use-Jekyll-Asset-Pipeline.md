@@ -6,6 +6,7 @@ Does your site use [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-as
 - [Vishal Telangre's Blog](http://blog.vishaltelangre.com/) : Personal website/blog for Vishal Telangre.
 - [Brewed In Palo Alto](http://www.brewedin.co/) : A publication about software, startups and other things thereabout.
 - [Larry Hynes](http://larryhynes.com) : A graphic designer in Galway, Ireland.
+- [Christoph Schiessl's Blog](http://www.csinaction.com) : Ruby on Rails and HTML5 developer from Munich, Germany.
 - Your site here... (keep this bullet)
 
 ### Wiki Update Policy
