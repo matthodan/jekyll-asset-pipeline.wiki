@@ -7,6 +7,7 @@ Does your site use [Jekyll Asset Pipeline](http://github.com/matthodan/jekyll-as
 - [Brewed In Palo Alto](http://www.brewedin.co/) : A publication about software, startups and other things thereabout.
 - [Larry Hynes](http://larryhynes.com) : A graphic designer in Galway, Ireland.
 - [Christoph Schiessl's Blog](http://www.csinaction.com) : Ruby on Rails and HTML5 developer from Munich, Germany.
+- [Kollegorna](http://www.kollegorna.se) : Swedish web agency building stuff with Drupal, Rails, Sinatra, Jekyll… [source code](https://github.com/kollegorna/kollegorna.se)
 - Your site here... (keep this bullet)
 
 ### Wiki Update Policy
